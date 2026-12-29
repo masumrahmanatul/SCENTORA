@@ -1,0 +1,23 @@
+#notesBox {
+    text-align: center;
+}
+
+#notesBox fieldset {
+    width: 100%;
+    max-width: 700px;
+}
+
+#notesBox label {
+    display: inline-block;
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+#notesBox button {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+#output {
+    text-align: center;
+}

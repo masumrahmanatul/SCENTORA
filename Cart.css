@@ -1,0 +1,24 @@
+#cartOutput {
+    text-align: center;
+}
+
+#cartOutput table {
+    width: 800px;
+    max-width: 100%;
+}
+
+#checkoutForm button {
+    margin-left: 20px;
+}
+
+#totalBox {
+    text-align: right;
+    font-size: 15px;
+}
+
+#finalMessage {
+    margin-left: 20px;
+    margin-right: 20px;
+    color: #390002;
+    font-weight: bold;
+}

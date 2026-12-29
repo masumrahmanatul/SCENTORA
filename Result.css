@@ -1,0 +1,20 @@
+#answers, #tip {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+#tip {
+    color: #390002;
+    font-weight: bold;
+}
+
+#resultButtons {
+    text-align: center;
+}
+
+#resultButtons button {
+    margin-left: 10px;
+    margin-right: 10px;
+}

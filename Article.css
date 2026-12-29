@@ -1,0 +1,39 @@
+#article {
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+    background-color: white;
+    border: 3px solid #390002;
+    padding: 20px;
+}
+
+#articleCategory {
+    color: #390002;
+    font-weight: bold;
+}
+
+#articleTitle {
+    text-align: left;
+}
+
+#articleDate {
+    color: #5C5766;
+    font-size: 14px;
+}
+
+#articlePicture {
+    height: 200px;
+}
+
+#articleBody {
+    line-height: 1.6;
+}
+
+#articleButtons {
+    text-align: center;
+}
+
+#articleButtons button {
+    margin-left: 10px;
+    margin-right: 10px;
+}

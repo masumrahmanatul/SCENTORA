@@ -1,0 +1,45 @@
+#searchBar {
+    text-align: center;
+    max-width: 100%;
+}
+
+#search {
+    width: 400px;
+    max-width: 100%;
+}
+
+#sort {
+    width: 180px;
+    max-width: 100%;
+}
+
+#layout, #layout td {
+    border: none;
+}
+
+#filters {
+    width: 22%;
+    min-width: 200px;
+    text-align: left;
+    vertical-align: top;
+    border-right: 1px solid #390002;
+}
+
+#results {
+    width: 75%;
+    min-width: 280px;
+    vertical-align: top;
+}
+
+#minPrice, #maxPrice {
+    width: 80px;
+}
+
+#output table {
+    width: 640px;
+    max-width: 100%;
+}
+
+#output td {
+    width: 33%;
+}

@@ -1,0 +1,47 @@
+#detailTable td {
+    text-align: left;
+    vertical-align: top;
+}
+
+#pictureCell {
+    width: 280px;
+}
+
+#bigPicture {
+    width: 260px;
+    max-width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background-color: #F1E3EA;
+    border-radius: 10px;
+}
+
+#brandName {
+    color: #390002;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#perfumeName {
+    text-align: left;
+}
+
+#notesTable {
+    width: 100%;
+}
+
+#buyForm button, #reviewForm button {
+    margin-left: 20px;
+}
+
+#priceText {
+    font-size: 20px;
+    font-weight: bold;
+    color: #390002;
+}
+
+#reviewList {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+}

@@ -1,0 +1,17 @@
+#output {
+    text-align: center;
+}
+
+#output td:first-child {
+    font-weight: bold;
+    background-color: #F1E3EA;
+}
+
+#compareButtons {
+    text-align: center;
+}
+
+#compareButtons button {
+    margin-left: 10px;
+    margin-right: 10px;
+}

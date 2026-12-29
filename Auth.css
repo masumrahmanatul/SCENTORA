@@ -1,0 +1,21 @@
+#authLayout, #authLayout td {
+    border: none;
+    background-color: transparent;
+    vertical-align: top;
+}
+
+#loginForm button, #registerForm button {
+    margin-left: 20px;
+}
+
+#registerMessage {
+    margin-left: 20px;
+    margin-right: 20px;
+    color: #390002;
+    font-weight: bold;
+}
+
+#loginMessage {
+    margin-left: 20px;
+    margin-right: 20px;
+}

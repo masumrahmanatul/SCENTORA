@@ -1,0 +1,26 @@
+#categoryButtons, #categoryName {
+    text-align: center;
+}
+
+#categoryButtons button {
+    margin-left: 6px;
+    margin-right: 6px;
+}
+
+#categoryName {
+    color: #5C5766;
+}
+
+#featured {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    background-color: #F1E3EA;
+    border: 3px solid #390002;
+    text-align: center;
+    padding: 20px;
+}
+
+#output {
+    text-align: center;
+}

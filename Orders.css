@@ -1,0 +1,38 @@
+#ordersNote {
+    text-align: center;
+    margin: 12px auto 24px;
+}
+
+#orderList {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+#orderList table {
+    width: 100%;
+}
+
+#orderDetails {
+    width: 100%;
+    max-width: 900px;
+    margin: 28px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #390002;
+    border-radius: 10px;
+}
+
+#orderDetails h3 {
+    color: #390002;
+}
+
+#orderDetails table {
+    width: 100%;
+}
+
+#orderDetails button {
+    margin-top: 12px;
+}
+
